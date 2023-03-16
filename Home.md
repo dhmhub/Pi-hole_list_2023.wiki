@@ -4,8 +4,8 @@ Listas de Bloqueio Pi-hole 2023
 * Reclassificação
 * Dupla testagem de validação de DNS, para verificar os que ainda estão ativos (Mantido apenas os ativos)
 * Youtube, Bloqueios parcial de URLs
+* Lista de Regex
 
-Em breve lista de bloqueios Pornografia
 *******************
 Pi-hole 2023 Blocklists
 
@@ -13,5 +13,4 @@ Pi-hole 2023 Blocklists
 * Reclassification
 * Double testing of DNS validation, to check which ones are still active (Kept only the active ones)
 * Youtube, Partial URL Blocking
-
-Coming soon Porn block list
+* Regex list
